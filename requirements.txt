@@ -1,4 +1,7 @@
 pandas
 numpy
 joblib
-sklearn
+scikit-learn
+plotly
+keras
+torch
